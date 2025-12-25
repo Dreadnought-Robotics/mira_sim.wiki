@@ -1,0 +1,27 @@
+## Installation
+```
+git clone https://github.com/davidnoronha1/mira_sim
+cd mira_sim
+make install-deps
+```
+
+Similar instructions as the [mira](https://github.com/davidnoronha1/mira) repository (the makefile infra is shared)
+
+## Usage
+
+1) Launch the simulator
+```
+make simulator-sauvc
+```
+
+2) Launch the arudpilot SITL
+```
+make sitl
+```
+
+* - You need Docker & Docker compose for this
+
+3) Launch QGroundControl
+& Connect to 127.0.0.1:5760
+
+4) The simulator also publishes several ros topics which you can inspect with `ros2 topic list`
