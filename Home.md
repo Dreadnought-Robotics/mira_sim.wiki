@@ -3,6 +3,7 @@
 git clone https://github.com/davidnoronha1/mira_sim
 cd mira_sim
 make install-deps
+docker build -t ardupilot-sitl .
 ```
 
 Similar instructions as the [mira](https://github.com/davidnoronha1/mira) repository (the makefile infra is shared)
