@@ -1,4 +1,15 @@
 ## Installation
+
+### Stonefish
+```
+sudo apt install libglm-dev libsdl2-dev libfreetype6-dev cmake build-essential
+git clone https://github.com/patrykcieslak/stonefish
+cd stonefish
+cmake -B build
+cmake --build build
+```
+
+### Simulator & SITL
 ```
 git clone https://github.com/davidnoronha1/mira_sim
 cd mira_sim
