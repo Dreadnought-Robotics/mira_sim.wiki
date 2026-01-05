@@ -1,5 +1,12 @@
 ## Installation
 
+### Git LFS
+```
+sudo apt install git-lfs
+git lfs install
+```
+^^ do this before cloning the repository 
+
 [Video Guide](https://drive.google.com/file/d/1QIzgG1F5EJr21YtddQ0EiWmDpCc0zWec/view?usp=sharing)
 
 ### Stonefish
