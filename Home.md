@@ -1,5 +1,7 @@
 ## Installation
 
+[Video Guide](https://drive.google.com/file/d/1QIzgG1F5EJr21YtddQ0EiWmDpCc0zWec/view?usp=sharing)
+
 ### Stonefish
 ```
 sudo apt install libglm-dev libsdl2-dev libfreetype6-dev cmake build-essential
