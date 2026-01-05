@@ -31,7 +31,7 @@ make simulator-sauvc
 make sitl
 ```
 
-* - You need Docker & Docker compose for this
+* You need Docker & Docker compose for this
 
 3) Launch QGroundControl
 & Connect to 127.0.0.1:5760
