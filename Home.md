@@ -25,6 +25,8 @@ Similar instructions as the [mira](https://github.com/davidnoronha1/mira) reposi
 ```
 make simulator-sauvc
 ```
+Alternativley you can use `make simulator-tac` and `make simulator-tac-docking` depending on the task at hand
+
 
 2) Launch the arudpilot SITL
 ```
