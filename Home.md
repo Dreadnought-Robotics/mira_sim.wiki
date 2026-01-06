@@ -20,7 +20,7 @@ cmake --build build
 
 ### Simulator & SITL
 ```
-git clone https://github.com/davidnoronha1/mira_sim
+git clone --recurse-submodules https://github.com/davidnoronha1/mira_sim
 cd mira_sim
 make install-deps
 docker build -t ardupilot-sitl .
