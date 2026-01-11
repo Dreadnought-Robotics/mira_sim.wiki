@@ -16,10 +16,12 @@ git clone https://github.com/patrykcieslak/stonefish
 cd stonefish
 cmake -DCMAKE_BUILD_TYPE=Debug -B build
 cmake --build build
+cd build && sudo make install
 ```
 
 ### Simulator & SITL
 ```
+sudo apt install ninja-build lld ros-jazzy-tf-transformations
 git clone --recurse-submodules https://github.com/davidnoronha1/mira_sim
 cd mira_sim
 make install-deps
