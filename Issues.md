@@ -17,3 +17,14 @@ If you can encounter another issue and are able to diagnose it, please add it to
 
 ## SITL
 During the first use - you might need it to compile, so remove the `-N` flag from `docker-compose.yml`, and run `make sitl`, after the first run, you can add it again to prevent unneccessary rebuilding each time
+
+## stonefish_ros2
+Package is not found or not built, this is usually because of a mismatching stonefish version, make sure to use the latest master version of the stonefish repository or because the package has not been cloned, to clone it
+
+```
+git submodule update --init --recursive
+```
+will download the package, then you can try rebuilding
+
+## tf_transformations
+This is seen when launching the simulator from ardusub_patch.py, This is caused when `ros-jazzy-tf-transformations` is not installed
