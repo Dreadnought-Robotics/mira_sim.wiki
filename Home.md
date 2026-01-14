@@ -1,5 +1,7 @@
 ## Installation
 
+[Showcase and basic installation instructions video](https://drive.google.com/file/d/1QIzgG1F5EJr21YtddQ0EiWmDpCc0zWec/view?usp=sharing)
+
 ### Git LFS
 ```
 sudo apt install git-lfs
