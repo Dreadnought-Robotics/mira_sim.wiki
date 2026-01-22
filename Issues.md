@@ -41,3 +41,6 @@ newgrp docker
 
 ## Missing / bad textures or materials when loading simulator
 This usually means the required assets havent been cloned with git lfs, You can do this by following the installation instructions on how to install git lfs then running `git lfs pull`
+
+## Bad performance
+You can slightly remedy this by reducing rendering quality in the simulator by modifying the launch files and setting rendering quality to `low` or `medium` (see [SAUVC launch file](https://github.com/Dreadnought-Robotics/mira_sim/blob/master/src/dnt_simulator/launch/sauvc.launch.py) for reference)
