@@ -1,9 +1,10 @@
-Often the simulator will crash for no reason, you can help diagnose this by building stonefish in debug mode, That is
-```
-cmake -DCMAKE_BUILD_TYPE=Debug -B build
-cmake --build build
-cd build && sudo make install
-```
+> [!IMPORTANT]
+> Often the simulator will crash for no reason, you can help diagnose this by building stonefish in debug mode, That is
+> ```
+> cmake -DCMAKE_BUILD_TYPE=Debug -B build
+> cmake --build build
+> cd build && sudo make install
+> ```
 
 This will compile the simulator with more logging so the issue can be more visibly seen.
 Please file an issue in this repository for an issues related to the simulator!
