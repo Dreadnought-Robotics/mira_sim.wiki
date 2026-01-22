@@ -29,3 +29,14 @@ will download the package, then you can try rebuilding
 ## tf_transformations
 Import not found ->
 This is seen when launching the simulator from ardusub_patch.py, This is caused when `ros-jazzy-tf-transformations` is not installed
+
+## Docker missing / first time docker installation:
+```
+sudo apt install docker.io docker-buildx docker-compose
+sudo groupadd docker
+sudo usermod -aG docker $USER
+newgrp docker
+```
+
+## Missing / bad textures or materials when loading simulator
+This usually means the required assets havent been cloned with git lfs, You can do this by following the installation instructions on how to install git lfs then running `git lfs pull`
