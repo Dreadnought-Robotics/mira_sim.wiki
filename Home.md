@@ -22,33 +22,56 @@ cd build && sudo make install
 ```
 
 ### Simulator & SITL
-```
-sudo apt install ninja-build lld ros-jazzy-tf-transformations
-git clone --recurse-submodules https://github.com/davidnoronha1/mira_sim
+
+Fork the repo first, then follow the steps below:
+```bash
+git clone --recurse-submodules https://github.com/<your-github-username>/mira_sim
 cd mira_sim
+git checkout -b setup
+```
+
+Then install dependencies and build:
+```bash
+sudo apt install ninja-build lld ros-jazzy-tf-transformations
 make install-deps
 docker build -t ardupilot-sitl .
 ```
+
 
 Similar instructions as the [mira](https://github.com/davidnoronha1/mira) repository (the makefile infra is shared)
 
 ## Usage
 
-1) Launch the simulator
+Follow these steps to get the simulator running:
+
+1. Launch the simulator
 ```
-make simulator-sauvc
+   make simulator-sauvc
 ```
-Alternativley you can use `make simulator-tac` and `make simulator-tac-docking` depending on the task at hand
+   Alternatively, you can use `make simulator-tac` or `make simulator-tac-docking` depending on the task at hand.
 
+2. Choose your control method:
 
-2) Launch the arudpilot SITL
+   **Option A — Control using QGroundControl:**
+   Launch QGroundControl and connect to `127.0.0.1:5760`
+
+   **Option B — Test a controls script:**
+   Open a new terminal and run:
 ```
-make sitl
+   ros2 run mira2_control_master alt_master --ros-args -p pixhawk_address:=udp:127.0.0.1:14550
 ```
 
-* You need Docker & Docker compose for this
+3. Launch the Ardupilot SITL
+```
+   make sitl
+```
+   > [!NOTE]
+   > Always run `make sitl` after the `alt_master` command.
+   > You need Docker and Docker Compose installed for this step.
 
-3) Launch QGroundControl
-& Connect to 127.0.0.1:5760
+4. The simulator also publishes several ROS topics which you can inspect with:
+```
+   ros2 topic list
+```
 
-4) The simulator also publishes several ros topics which you can inspect with `ros2 topic list`
+
