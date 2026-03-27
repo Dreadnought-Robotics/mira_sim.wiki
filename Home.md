@@ -56,7 +56,7 @@ Follow these steps to get the simulator running:
    Launch QGroundControl and connect to `127.0.0.1:5760`
 
    **Option B — Test a controls script:**
-   Open a new terminal, activate the virtual environment, and run:
+   Open a new terminal and run:
 ```bash
    source ~/mira/.venv/bin/activate
    ros2 run mira2_control_master alt_master --ros-args -p pixhawk_address:=udp:127.0.0.1:14550
