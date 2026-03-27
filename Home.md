@@ -45,7 +45,7 @@ Similar instructions as the [mira](https://github.com/davidnoronha1/mira) reposi
 Follow these steps to get the simulator running:
 
 1. Launch the simulator
-```
+```bash
    make simulator-sauvc
 ```
    Alternatively, you can use `make simulator-tac` or `make simulator-tac-docking` depending on the task at hand.
@@ -56,13 +56,14 @@ Follow these steps to get the simulator running:
    Launch QGroundControl and connect to `127.0.0.1:5760`
 
    **Option B — Test a controls script:**
-   Open a new terminal and run:
-```
+   Open a new terminal, activate the virtual environment, and run:
+```bash
+   source ~/mira/.venv/bin/activate
    ros2 run mira2_control_master alt_master --ros-args -p pixhawk_address:=udp:127.0.0.1:14550
 ```
 
 3. Launch the Ardupilot SITL
-```
+```bash
    make sitl
 ```
    > [!NOTE]
@@ -70,7 +71,7 @@ Follow these steps to get the simulator running:
    > You need Docker and Docker Compose installed for this step.
 
 4. The simulator also publishes several ROS topics which you can inspect with:
-```
+```bash
    ros2 topic list
 ```
 
